@@ -1,0 +1,15 @@
+{
+  "name": "mira-paper-page",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Research project page for MIRA: Multi-dimensional Reward Alignment for Hand-Object Interaction Video Generation.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4173",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173"
+  },
+  "devDependencies": {
+    "vite": "8.3.8"
+  }
+}

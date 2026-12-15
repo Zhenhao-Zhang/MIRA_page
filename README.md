@@ -24,10 +24,9 @@ npm run preview
 
 ## 内容维护
 
-- `index.html`：论文标题、作者、摘要、方法说明、视频播放器及场景示例。
+- `index.html`：论文标题、作者、摘要、方法说明及场景示例。
 - `style.css`：配色、布局和移动端样式。
 - `main.js`：章节导航和图片查看器。
-- `public/assets/`：论文原图导出的 WebP 图片，以及视频 `pipeline.mp4` 和封面 `pipeline-poster.jpg`。
-- `pipeline.mov`：用户提供的原始视频，保持不变。网页副本无损封装为 H.264/AAC MP4，并前置索引以便在线播放；保留完整视频、旁白和章节。
+- `public/assets/`：仅保留页面使用的 WebP 图片及网站图标，包括图片查看器使用的高清原图。
 
-页面内容对应所提供论文的 `main.tex`、`sec/` 和 `fig/`。没有添加未经确认的发表状态、arXiv 编号或代码链接。获得正式资源后，可在 `index.html` 的 `hero-actions` 中补充入口。
+页面内容对应所提供论文的 `main.tex`、`sec/` 和 `fig/`。首页已添加核实后的论文链接：https://arxiv.org/abs/2611.39679 。未添加未经确认的发表状态或代码链接；后续资源入口可在 `index.html` 的 `hero-actions` 中维护。

@@ -132,14 +132,6 @@ h2 { font-size: clamp(30px, 3.2vw, 40px); line-height: 1.18; font-weight: 550; l
 .image-zoom:hover .zoom-indicator { background: var(--blue); color: #fff; border-color: var(--blue); }
 .paper-figure figcaption { font-size: 12px; color: #818996; line-height: 1.8; margin: 17px auto 0; max-width: 940px; text-align: center; }
 .paper-figure figcaption strong { color: #535f71; }
-.video-figure { margin-bottom: 38px; }
-.video-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 14px; }
-.video-heading h3 { font-size: 15px; font-weight: 550; }
-.video-heading > span { color: var(--muted); font-size: 11px; white-space: nowrap; }
-.video-figure video { display: block; width: 100%; height: auto; aspect-ratio: 967 / 544; border: 1px solid var(--line); border-radius: 10px; background: #17202d; }
-.video-figure video:focus-visible { outline: 3px solid #7893e5; outline-offset: 5px; }
-.video-figure figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; max-width: none; text-align: left; }
-.video-figure .text-link { color: var(--blue); }
 .alignment-note { display: flex; align-items: center; gap: 20px; padding: 26px 0 0; margin-top: 29px; border-top: 1px solid var(--line); }
 .note-mark { font-size: 35px; color: #b4bfd6; line-height: 1; align-self: flex-start; }
 .alignment-note h3 { font-size: 14px; font-weight: 550; }
@@ -229,9 +221,6 @@ h2 { font-size: clamp(30px, 3.2vw, 40px); line-height: 1.18; font-weight: 550; l
   .alignment-note { gap: 13px; }
   .alignment-note h3 { font-size: 13px; }
   .alignment-note p { font-size: 11px; }
-  .video-heading h3 { font-size: 13px; }
-  .video-heading > span { font-size: 10px; }
-  .video-figure { margin-bottom: 28px; }
   .split-heading { display: block; }
   .split-heading > p { max-width: 100%; font-size: 12px; margin-top: 18px; }
   .examples-figure { margin-top: 24px; }
